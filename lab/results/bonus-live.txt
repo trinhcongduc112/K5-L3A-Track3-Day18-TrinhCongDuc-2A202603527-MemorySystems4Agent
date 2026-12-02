@@ -1,0 +1,10 @@
+Provider=custom Model=day18-qwen
+Synthetic example. Provider usage is reported for the recall turn only.
+BaselineAgent (offline) recall=0.0 estimated_prompt=8 provider_input=None provider_output=None
+Mình chưa có thông tin để trả lời.
+BaselineAgent (live) recall=0.0 estimated_prompt=75 provider_input=99 provider_output=5
+Tôi chưa biết.
+AdvancedAgent (offline) recall=1.0 estimated_prompt=23 provider_input=None provider_output=None
+Tên: Thanh Lam. Nơi ở hiện tại: Cao Bằng.
+AdvancedAgent (live) recall=1.0 estimated_prompt=94 provider_input=129 provider_output=16
+Tên bạn là Thanh Lam và hiện sống tại Cao Bằng.

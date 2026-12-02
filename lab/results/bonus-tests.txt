@@ -1,0 +1,8 @@
+....                                                                     [100%]
+==================================== PASSES ====================================
+=========================== short test summary info ============================
+PASSED lab/tests/student/test_bonus.py::test_confidence_threshold_controls_persisted_corrections
+PASSED lab/tests/student/test_bonus.py::test_decay_uses_fact_age_and_confirmation_refreshes_only_that_fact
+PASSED lab/tests/student/test_bonus.py::test_live_dispatch_sends_scoped_context_and_tracks_provider_usage
+PASSED lab/tests/student/test_bonus.py::test_live_retry_does_not_append_the_failed_message_twice
+4 passed in 0.04s
